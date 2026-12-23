@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Born on the Edge</title>
+<meta name="claude:search" content="An article about one question in astronomy: do giant stars help new stars to be born? It gives the idea tested, how 633 bubbles in the Milky Way were counted, the answer with its errors, what is real and what is imagined in the one-minute film, all sources, and which AI models did which part.">
+<meta name="description" content="Do giant stars help new stars to be born? One idea, 633 bubbles, and an answer with its errors.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Born on the Edge">
+<meta property="og:description" content="Do giant stars help new stars to be born? One idea, 633 bubbles, and an answer with its errors.">
+<meta property="og:url" content="https://humamal.github.io/born-on-the-edge/">
+<meta property="og:image" content="https://humamal.github.io/born-on-the-edge/media/births.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Hanken+Grotesk:wght@400;600&display=swap">
+<style>
+.cr{color:var(--soft);font-size:14px;line-height:1.5}
+:root{color-scheme:dark;--bg:#111a3a;--deep:#0a1026;--ink:#eef1fb;--soft:#b9c3e2;--line:#33407a;--sky:#86d3ff;--rose:#ff9a8f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,"Bodoni 72",serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,76px)}h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:18px}h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 16px;max-width:66ch}a{color:var(--sky);text-underline-offset:3px}a:focus-visible,video:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:flex-start;background:var(--deep) url(media/ridge.jpg) 62% 100%/cover no-repeat}
+header .w{width:100%;padding-top:clamp(36px,7vh,84px)}
+header h1,header p{text-shadow:0 2px 22px #050a1e,0 0 6px #050a1ecc}
+header p{font-size:clamp(18px,2vw,22px);line-height:1.45;margin-top:16px;max-width:34em}
+.by{font-size:15px;background:var(--deep);color:var(--soft)}.by .w{padding-block:14px}.by p{margin:0;max-width:none}
+section{padding:clamp(48px,7vw,88px) 0}.deep{background:var(--deep)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:start}
+.film{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:center}
+video,img{display:block;width:100%;height:auto;background:#000}video{aspect-ratio:9/16}
+figure{margin:0}figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:10px}
+.big{font-size:clamp(20px,2.3vw,26px);line-height:1.4;max-width:30em}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border-top:1px solid var(--line)}
+.ideas div{padding:18px 22px 18px 0}.ideas div+div{padding-left:22px;border-left:1px solid var(--line)}.ideas b{display:block;font-size:22px;color:var(--sky);font-weight:600}.ideas p{margin:0;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0}.steps li{padding:16px 0;border-top:1px solid var(--line);max-width:66ch}.steps b{color:var(--sky);font-weight:600}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}.four b{display:block;color:var(--ink);font-size:16px;font-weight:600;margin-bottom:4px}
+.chart{margin:30px 0 8px;position:relative}
+.row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 118px;gap:18px;align-items:center;padding:13px 0}
+.row span small{display:block;color:var(--soft);font-size:14px;line-height:1.35}
+.t{position:relative;height:26px;background:linear-gradient(var(--ink),var(--ink)) 25% 0/2px 100% no-repeat,linear-gradient(var(--rose),var(--rose)) 75% 0/2px 100% no-repeat}
+.t i{position:absolute;top:10px;height:6px;border-radius:3px;background:var(--sky)}.t u{position:absolute;top:5px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--sky);border:2px solid var(--deep)}
+.sum i{height:12px;top:7px;border-radius:6px}.sum{font-weight:600}
+.ax{padding-top:0;font-size:14px;color:var(--soft)}.ax .t{background:none;height:44px;line-height:1.25}.ax .t em{position:absolute;transform:translateX(-50%);font-style:normal;text-align:center;width:9.5em}
+table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-top:1px solid var(--line)}th{font-weight:600}td:first-child{white-space:nowrap}
+.src{columns:2;column-gap:56px;padding:0;margin:0;list-style:none;font-size:15px;line-height:1.5}.src li{break-inside:avoid;margin-bottom:12px}
+code{font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;color:var(--soft)}
+footer{background:var(--deep);color:var(--soft);font-size:15px;padding:34px 0 60px}
+@media(max-width:820px){.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.two,.film{grid-template-columns:minmax(0,1fr)}.film video{max-width:360px;margin:auto}.ideas{grid-template-columns:1fr}.ideas div,.ideas div+div{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}
+.row{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.row .t{grid-column:1/-1;grid-row:2}.ax .t{grid-row:1}.ax>span{display:none}.ax .t em{width:6.5em}.src{columns:1}
+header{min-height:78vh;background-position:66% 100%}}
+@media(max-width:600px){.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{color:var(--sky);font-weight:600;white-space:normal}.stack tr:has(th){display:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Born on the Edge</h1>
+<p>A giant star blows a bubble into the cloud where it was born. For the same amount of gas, are more stars born on the bubble’s edge, or fewer? We counted. The short answer: about as many. Perhaps somewhat more, perhaps no more at all, but probably not one and a half times as many.</p>
+</div></header>
+<div class="by"><div class="w"><p>A small study by Humam Al Rubaye, 23 December 2026, carried out and written up with AI models that are <a href="#who">named below</a>. No human scientist has reviewed it. Picture above: NASA, ESA, CSA, and STScI (Webb).</p></div></div>
+
+<section class="deep" id="film"><div class="w film">
+<video controls playsinline preload="metadata" poster="media/poster.jpg" aria-label="One-minute film: from the whole bubble Gum 31 down to its wall, the Cosmic Cliffs, as a million years pass"><source src="media/born_on_the_edge_60s.mp4" type="video/mp4"></video>
+<div>
+<h2>The question in one minute</h2>
+<p class="big">The film starts with real data: a whole bubble, photographed by the new Roman Space Telescope. Other telescopes fill in what it cannot see. We fall to the bubble’s edge, a wall of gas, and then about a million years go by.</p>
+<p>The wall wears away, hidden stars come out, a bright star dies. The places are real. What happens to them over time is imagined, and <a href="#real">this list</a> says which is which. The small words in the film follow the same rule: the scale in light-years is real, the running clock is imagined.</p>
+<p>The music was made with AI and is inspired by Iraqi instrumental music: oud, frame drums and the small fast khishba, over slow sounds of space. Every sound is synthetic. No musician was recorded.</p>
+<p class="cr">Pictures: NASA, STScI, Caltech/IPAC (Roman); ESA (Herschel); NASA/JPL-Caltech (Spitzer); NASA, ESA, CSA, and STScI (Webb); Cassiopeia A: NASA, ESA, CSA, STScI, D. Milisavljevic, T. Temim, I. De Looze. Combined and changed by us. Details under <a href="#sources">Sources</a>.</p>
+</div></div></section>
+
+<section id="layers"><div class="w">
+<h2>One place, four telescopes</h2>
+<p class="big">No telescope sees everything. So we laid real data from four telescopes on top of each other, each in its true position.</p>
+<div class="four">
+<figure><img src="media/layer1.jpg" width="640" height="960" alt="A round blue hollow in a gold and violet cloud, full of stars" loading="lazy"><figcaption><b>Roman: the whole bubble</b>Gum 31, about 7,600 light-years away. Hot, heavy stars inside it blew the hollow.</figcaption></figure>
+<figure><img src="media/layer2.jpg" width="640" height="960" alt="The same hollow with its wall glowing red and gold, and red points along it" loading="lazy"><figcaption><b>Herschel and Spitzer: the hidden part</b>Red: colder dust. Gold: warmer dust. Herschel saw both in light that Roman cannot see. Red points: the youngest of the likely newborn stars in Spitzer’s list, 64 in the film’s opening view.</figcaption></figure>
+<figure><img src="media/layer3.jpg" width="640" height="960" alt="A sharp wall of gas appears under a dusky violet sky, still in the red of the dust" loading="lazy"><figcaption><b>Webb: the detail</b>Close to the wall, Roman’s picture gets soft. Webb’s picture of the same spot takes over: first its gas, in Roman’s colours, then its stars.</figcaption></figure>
+<figure><img src="media/layer4.jpg" width="640" height="960" alt="The Cosmic Cliffs: an orange wall of gas under a dark blue sky with bright stars" loading="lazy"><figcaption><b>The Cosmic Cliffs</b>One small piece of the bubble’s edge, shown about 12 times larger than at the start. Here the clock starts to run.</figcaption></figure>
+</div>
+<p style="margin-top:26px">Webb and Roman were lined up on 460 stars that both of them saw. The typical miss is less than a third of a pixel in the Roman picture we used. Herschel sees light that our eyes cannot, so its colours were chosen by us. Roman’s gas and stars were dimmed under it so that the glow shows.</p>
+<p class="cr">Pictures: NASA, STScI, Caltech/IPAC (Roman); ESA (Herschel); NASA/JPL-Caltech (Spitzer); NASA, ESA, CSA, and STScI (Webb). Combined and recoloured by us.</p>
+</div></section>
+
+<section class="deep" id="why"><div class="w two">
+<div>
+<h2>Why it matters</h2>
+<p>Every star was once cold gas in a dark cloud. So was the Sun, and so were the atoms in your body. Whatever decides how many stars a cloud can make also helps decide how many stars our galaxy has.</p>
+<p>The heaviest newborn stars shine and blow so hard that they push the gas away and leave a bubble. We call them giant stars here, although astronomers use that word for swollen old stars. That may end the births, because the gas is gone. Or it may start new ones, because the gas is squeezed on the edge.</p>
+<p>A biologist knows this from a forest after a fire. Seedlings stand along the edge of the burn. Did the fire help them, or were they growing there anyway?</p>
+<p>It is also our own story. The Sun is now inside a related kind of hollow, about 1,000 light-years wide, blown by exploding stars. Nearly all young star regions near us lie on its skin, and the astronomers who mapped it conclude that the growing bubble made them (<a href="https://arxiv.org/abs/2201.05124">Zucker and others 2022</a>). That is one bubble, studied in another way than ours.</p>
+</div>
+<figure><img src="media/rcw120.jpg" width="1200" height="1015" alt="A ring of glowing dust around a giant star. Small circles mark 22 likely newborn stars; two dashed rings mark the edge zone." loading="lazy"><figcaption>One of the 633 bubbles we counted: RCW 120, seen by the Spitzer Space Telescope. Small circles: 22 likely newborn stars. Between the dashed rings: the edge as we defined it. Picture: NASA/JPL-Caltech; colours chosen by us.</figcaption></figure>
+</div></section>
+
+<section id="idea"><div class="w">
+<h2>The idea we tested</h2>
+<p class="big">For the same amount of gas, at least one and a half times as many stars are born on the edge of a giant star’s bubble as elsewhere.</p>
+<p>“For the same amount of gas” is the heart of it. Edges hold more gas, and more gas makes more stars anywhere. A crowd of young stars on an edge proves nothing by itself.</p>
+<div class="ideas"><div><b>More births</b><p>1.5 times as many stars, or more. This is what we would expect if the bubble starts births.</p></div><div><b>In between</b><p>Somewhat more, about the same, or somewhat fewer. The bubble mostly sweeps gas together.</p></div><div><b>Fewer births</b><p>Two thirds as many, or fewer. This is what we would expect if the bubble ends births.</p></div></div>
+</div></section>
+
+<section class="deep" id="how"><div class="w two">
+<div>
+<h2>How we counted</h2>
+<ol class="steps">
+<li><b>Rules first.</b> The plan and the pass mark were written down and locked before any star was compared with any bubble. A second plan was locked before the second count, when we already knew the first result.</li>
+<li><b>633 bubbles</b> along the Milky Way, from a public list made with the help of volunteers, and 39,549 likely newborn stars from another public list.</li>
+<li><b>Gas by weight.</b> The Herschel satellite saw the glow of cold dust. A public map made from it lets us work out how much gas lies at each place.</li>
+<li><b>Hidden stars.</b> Bright edges hide faint stars. To measure how many, we planted 164,736 artificial ones in real pictures and searched for them again.</li>
+<li><b>Empty circles.</b> The same count was made on circles without a bubble, on similar gas.</li>
+<li><b>Two programs,</b> written separately by two AI models from the same plan. They were first tested on 200 artificial skies. After a correction, both found planted boosts of 1.5 and 2 again. Then, for the second count, the real list was opened, once for the main number.</li>
+</ol>
+</div>
+<div>
+<h2>What we found</h2>
+<p>Our first count gave 0.83 times as many, but it had two errors, explained below. In the second count we found 884 likely newborn stars that were bright enough, in the denser gas on the edges. From the gas alone we expected about 659. That is 1.34 times as many.</p>
+<p>That is not yet a fair number. Circles without a bubble read too high as well. Compared with them, the two programs gave 1.16 and 1.12. And our method reads too low: on artificial skies with no boost at all, it said 0.90 and 0.88 instead of 1. Corrected for that too, the result is <b>1.28</b> (range 1.12 to 1.49). By our locked rule that means somewhat more, but less than one and a half times. It was a narrow decision: the upper end almost touches 1.5.</p>
+<p>Then another AI agent was told to break the result. It found that our last correction was too big, which brings 1.28 down to 1.18. It also found hints that the gas map misses some gas on the edges. If a tenth of the edge’s own gas were missing, 1.07 would be left. And in the densest gas, where a push by the bubble should show best, there was no surplus (0.97 to 0.99).</p>
+<p class="big">With all the doubts we could put a number on, except one explained below, the result is about 1.1, with a likely range of 0.87 to 1.45.</p>
+<p>So our count does not support the idea we tested, and not its opposite either. A small boost is possible. No boost, or slightly fewer births, is possible too. The locked result stays 1.28. The corrections came after we knew it, so they cannot replace it, but they are why we say “about as many”.</p>
+</div></div>
+<div class="w"><div class="chart" role="img" aria-label="Births on the edge compared with the same gas elsewhere. As planned 1.28, range 1.12 to 1.49. With a better correction 1.18, range 1.03 to 1.38. If the edges also hold ten percent more gas than the map shows, 1.07, range 0.93 to 1.24. All doubts but one: about 1.1, range 0.87 to 1.45. The idea tested needs 1.5.">
+<div class="row"><span>Counted by the plan</span><div class="t"><i style="left:37%;width:37%"></i><u style="left:53%"></u></div><span>1.28</span></div>
+<div class="row"><span>With a better correction<small>found by the agent told to break it</small></span><div class="t"><i style="left:28%;width:35%"></i><u style="left:43%"></u></div><span>1.18</span></div>
+<div class="row"><span>If edges also hold 10% more gas<small>other maps hint at it; an example, not measured</small></span><div class="t"><i style="left:18%;width:31%"></i><u style="left:32%"></u></div><span>1.07</span></div>
+<div class="row sum"><span>All doubts but one<small>partly a judgement</small></span><div class="t"><i style="left:12%;width:58%"></i><u style="left:37%"></u></div><span>about 1.1</span></div>
+<div class="row ax"><span></span><div class="t"><em style="left:25%">1<br>the same</em><em style="left:75%">1.5<br>the idea tested</em></div><span></span></div>
+</div><p style="color:var(--soft);font-size:15px">Births on the edge, compared with the same amount of gas elsewhere. Each bar shows where the true number may lie, and the dot is the best estimate. The first three bars hold only the luck of counting (95% range). The last adds other doubts, partly by judgement, but not clouds behind clouds, explained next.</p></div></section>
+
+<section id="doubt"><div class="w two">
+<div>
+<h2>What could still be wrong</h2>
+<p><b>Clouds behind clouds.</b> A flat map adds up everything along the line of sight. We think this makes our number too high, perhaps by 10 to 30%. It is not in the range above, and it would push the answer towards “no boost” or even slightly fewer.</p>
+<p><b>It depends on how one counts.</b> Other choices gave 1.12 to 1.55, so the highest ones lie just above our mark of 1.5. How to correct them was decided only after we knew the result, and they share its errors. The 1.55 is the first count again, nearly doubled by a correction, so we do not lean on it.</p>
+<p><b>The first count said 0.83.</b> It had two errors: warm edge gas looked too heavy, and glowing edges hid faint stars. The second count was built to measure both.</p>
+<p><b>“Newborn” means likely newborn.</b> The list goes by colour. We also planted older stars in the pictures. Of those bright enough for the list, about 7 to 10% would pass as newborns, on edges and elsewhere alike. Some others may be only knots of glowing dust, by our estimate at most about 6%.</p>
+<p><b>A count is not a cause.</b> Even a real surplus would not prove that the bubble made those stars.</p>
+</div>
+<div>
+<h2>What could help, and what others found</h2>
+<p>Maps of carbon monoxide gas that also show its speed could help. Speed can separate a bubble’s own cloud from much of what lies in front of it and behind it. Such maps exist (<a href="https://arxiv.org/abs/1707.05981">FUGIN</a> and <a href="https://arxiv.org/abs/2012.01527">SEDIGISM</a>). We used only their total light, not the speeds. The gas on the edges would have to be weighed to about 3%.</p>
+<p>Others have looked at this for years. Many found crowds of young stars or of dense gas on bubble edges (<a href="https://arxiv.org/abs/1111.0972">Thompson and others 2012</a>, <a href="https://arxiv.org/abs/1203.5486">Kendrew and others 2012</a>, <a href="https://arxiv.org/abs/1705.09877">Palmeirim and others 2017</a>), and our raw counts agree. The first two estimate that bubbles may have started the births of about 14 to 30% of the heaviest stars. Others warn how hard it is to tell whether a bubble started a star or the star was coming anyway (<a href="https://arxiv.org/abs/1502.05865">Dale and others 2015</a>).</p>
+</div></div></section>
+
+<section class="deep" id="real"><div class="w">
+<h2>Real and imagined in the film</h2>
+<div class="two" style="margin-bottom:34px"><figure><img src="media/births.jpg" width="1500" height="1000" alt="Webb’s picture of the Cosmic Cliffs with 14 white circles on the wall" loading="lazy"><figcaption>Webb’s real picture. The 14 circles are the places where stars light up in the film. Picture: NASA, ESA, CSA, and STScI; circles by us.</figcaption></figure>
+<div><p class="big">Nothing imagined in the film was used as evidence. It is a story told with a real picture.</p><p>We did count stars in this Webb picture and in two pictures from the Roman Space Telescope. They cannot decide it: they hold too few stars, and in the picture of Orion the bright heart hides many.</p><p>Stars really are forming there. Astronomers found at least 24 streams of gas shot out by very young stars in this region (<a href="https://arxiv.org/abs/2210.01101">Reiter and others 2022</a>). No one has watched a star switch on there: a birth takes hundreds of thousands of years.</p></div></div>
+<table class="stack"><tr><th>In the film</th><th>Real</th><th>Imagined</th></tr>
+<tr><td>The whole bubble</td><td>Roman’s picture of Gum 31</td><td>The feeling of depth. We used the dust map as a guess for what is near and what is far</td></tr>
+<tr><td>The red and gold glow</td><td>Herschel’s maps of dust at 70 and 250 micrometres, in their true place</td><td>The colours, their strength, the wave in which it lights up, and the dimming of Roman’s gas and stars under it. Its fine threads are Roman’s</td></tr>
+<tr><td>64 red points</td><td>The places of likely newborn stars in Spitzer’s list</td><td>Their glow, and the moment each lights up</td></tr>
+<tr><td>The dive to the Cosmic Cliffs</td><td>Webb’s picture, lined up with Roman’s</td><td>The colours and the light halfway, a mix of the two pictures; the depth, and the sky behind the wall</td></tr>
+<tr><td>The wall wears away</td><td>At the start: the colours, threads and stars. Light and wind of hot stars do wear such walls back</td><td>The exact shapes, the flowing gas and the speed: about a million years in half a minute. A yellow jet, a pale patch and a small pillar were replaced, because the moving gas turned them into odd figures. Later colours of gas and stars, light beams, floating dust, and fine texture copied from elsewhere in the cloud</td></tr>
+<tr><td>14 stars light up</td><td>The places: a second Webb picture shows a red point at each. We chose them by colour; some may be older stars or far galaxies</td><td>When they light up, how fast, their shape, colour and brightness, and the small jets of gas</td></tr>
+<tr><td>A bright star dies</td><td>The star stands in the picture. We do not know how heavy it is, or if it belongs to this cloud</td><td>Its death. Nothing says that it will explode, and the study is about bubbles from light and wind, not explosions</td></tr>
+<tr><td>What it leaves behind</td><td>Webb’s picture of a star that did explode, Cassiopeia A</td><td>Its place here, its growth and its white heat. The real one lies in another part of the sky</td></tr>
+<tr><td>The scale, the clock and the ages</td><td>The scale in light-years, at the distance of the bubble. The age of the star cluster inside it, 1 to 2 million years (<a href="https://arxiv.org/abs/1403.7047">Preibisch and others 2014</a>). The age of Cassiopeia A, about 340 years as we see it</td><td>The clock, and with it the ages of the newborn stars. The age and the fate of the star that dies</td></tr>
+</table></div></section>
+
+<section id="who"><div class="w">
+<h2>Who did what</h2>
+<table class="stack"><tr><th>Who</th><th>Part</th></tr>
+<tr><td>Humam Al Rubaye</td><td>Started and directed the project, chose what the films should feel like, and decides what is published</td></tr>
+<tr><td>Claude Opus 5.6<br>(Anthropic)</td><td>Carried out the study in Claude Code: the plans, the analysis, the checks, the program that makes the film, and this text. More than 500 separate AI helpers (“agents”) worked under it, on Claude Opus, Sonnet and Haiku models. They looked at pictures without knowing the question, read papers, and tried to break the result. Several more checked this article</td></tr>
+<tr><td>gpt-6.3-astra<br>(OpenAI)</td><td>Composed the music and played it by synthesis, reviewed the film and this article, and wrote one of the two counting programs. Claude shortened the music to one minute</td></tr>
+<tr><td>Gemini<br>(Google)</td><td>Wrote the other counting program</td></tr>
+</table>
+<p style="margin-top:24px">The models are tools here, not authors, and they can be wrong. They share the same data, so their agreement is not an outside confirmation. The programs, the data and the full log are not public yet. The locked plans have these fingerprints (SHA-256), so that anyone can later check that they were not changed after today. They do not prove when the plans were written.</p>
+<p><code>Plan 1: 85e49833a83088e5978380078ea631c83590c43c590f5172cb9a6b2e203b2605</code><br><code>Plan 2: d9744bf94d414806d1858669abbd5dbd6c8fb50151d6a390b0dec47ad7b252b1</code></p>
+</div></section>
+
+<section class="deep" id="sources"><div class="w">
+<h2>Sources</h2>
+<ul class="src">
+<li><b>Bubbles:</b> Milky Way Project, second data release, <a href="https://arxiv.org/abs/1905.12625">Jayasinghe and others 2019</a></li>
+<li><b>Newborn stars:</b> SPICY catalogue, <a href="https://arxiv.org/abs/2011.12961">Kuhn and others 2021</a></li>
+<li><b>Gas by weight:</b> Herschel Hi-GAL with PPMAP, <a href="https://arxiv.org/abs/1707.03808">Marsh and others 2017</a></li>
+<li><b>Glow and hidden stars:</b> Spitzer GLIMPSE and MIPSGAL pictures; recovery rates, <a href="https://arxiv.org/abs/1305.6585">Kobulnicky and others 2013</a></li>
+<li><b>First gas map:</b> ATLASGAL (ESO) with Planck, 870 micrometres, <a href="https://arxiv.org/abs/1511.07145">Csengeri and others 2016</a></li>
+<li><b>Gas checks:</b> carbon monoxide from FUGIN, <a href="https://arxiv.org/abs/1707.05981">Umemoto and others 2017</a>, and SEDIGISM, <a href="https://arxiv.org/abs/2012.01527">Schuller and others 2021</a>; maps made by CADE, IRAP Toulouse</li>
+<li><b>Bubble wall temperatures:</b> <a href="https://arxiv.org/abs/1203.5721">Anderson and others 2012</a></li>
+<li><b>Picture, Gum 31 in the Carina Nebula Complex</b> (<a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">Roman</a>): NASA, STScI, Caltech/IPAC; image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)</li>
+<li><b>Dust in the film:</b> Herschel Space Observatory, PACS at 70 and SPIRE at 250 micrometres (ESA), taken from <a href="https://sky.esa.int/">ESASky</a></li>
+<li><b>Picture, Cosmic Cliffs</b> (<a href="https://esawebb.org/images/weic2205a/">first</a>, <a href="https://esawebb.org/images/weic2205b/">second</a>): NASA, ESA, CSA, and STScI. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+<li><b>Picture, <a href="https://esawebb.org/images/weic2330a/">Cassiopeia A</a>:</b> NASA, ESA, CSA, STScI, D. Milisavljevic (Purdue University), T. Temim (Princeton University), I. De Looze (University of Gent). <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+<li><b>Picture, RCW 120:</b> NASA/JPL-Caltech, Spitzer; served by CDS, Strasbourg; colours chosen and tiny gaps filled by us</li>
+<li><b>Ages in the film:</b> star cluster in Gum 31, <a href="https://arxiv.org/abs/1403.7047">Preibisch and others 2014</a></li>
+<li><b>Services:</b> this research made use of ESASky (ESA) and hips2fits, a service provided by CDS</li>
+</ul>
+<p style="margin-top:22px;color:var(--soft);font-size:15px">The Roman and Webb pictures were cut, moved, lit, dimmed, recoloured, blended and partly retouched for the film, and stars were lifted off the gas. None of these organisations has endorsed the study or the film.</p>
+</div></section>
+<footer><div class="w"><p>Humam Al Rubaye, 23 December 2026. Text, film and page made with Claude Opus 5.6 in Claude Code, music with gpt-6.3-astra.</p></div></footer>
+</body>
+</html>
